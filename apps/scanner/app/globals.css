@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: radial-gradient(circle at 50% 0%, rgba(56,189,248,.18), transparent 30%), #050509;
+  color: white;
+}
+
+.glass {
+  background: rgba(18,18,32,.76);
+  border: 1px solid rgba(255,255,255,.11);
+  backdrop-filter: blur(18px);
+}
+
+.input {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.06);
+  padding: 15px;
+  color: white;
+}
+
+.btn {
+  border-radius: 16px;
+  background: linear-gradient(135deg, #8b5cf6, #38bdf8);
+  padding: 14px 18px;
+  font-weight: 800;
+}
+

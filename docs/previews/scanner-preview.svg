@@ -1,0 +1,27 @@
+<svg width="1000" height="760" viewBox="0 0 1000 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="s1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 0) rotate(90) scale(420)">
+      <stop stop-color="#38BDF8" stop-opacity=".28"/><stop offset="1" stop-color="#050509" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  </defs>
+  <rect width="1000" height="760" fill="#050509"/>
+  <rect width="1000" height="760" fill="url(#s1)"/>
+  <text x="90" y="104" fill="white" font-family="Inter, Arial" font-size="50" font-weight="900" letter-spacing="9">NOX</text>
+  <text x="92" y="136" fill="white" fill-opacity=".58" font-family="Inter, Arial" font-size="18">Door Scanner</text>
+  <circle cx="850" cy="104" r="34" fill="#38BDF8" fill-opacity=".14" stroke="#67E8F9" stroke-opacity=".5"/>
+  <path d="M832 96h36M832 112h36M842 86v36M858 86v36" stroke="#A5F3FC" stroke-width="3" stroke-linecap="round"/>
+  <rect x="90" y="190" width="820" height="228" rx="34" fill="#121220" fill-opacity=".78" stroke="white" stroke-opacity=".12"/>
+  <text x="130" y="250" fill="white" fill-opacity=".52" font-family="Inter, Arial" font-size="14" letter-spacing="5">TICKET QR CODE</text>
+  <rect x="130" y="280" width="740" height="64" rx="18" fill="white" fill-opacity=".07" stroke="white" stroke-opacity=".12"/>
+  <text x="158" y="321" fill="white" font-family="Inter, Arial" font-size="22">NOX-DEMO-TICKET-VALID</text>
+  <rect x="130" y="366" width="740" height="60" rx="18" fill="url(#btn)"/>
+  <text x="396" y="403" fill="white" font-family="Inter, Arial" font-size="18" font-weight="900">Validate &amp; Check In</text>
+  <rect x="90" y="456" width="820" height="198" rx="34" fill="#10B981" fill-opacity=".12" stroke="#34D399" stroke-opacity=".45"/>
+  <circle cx="148" cy="530" r="28" fill="#34D399" fill-opacity=".2" stroke="#6EE7B7" stroke-width="3"/>
+  <path d="M136 530l9 10 18-22" stroke="#A7F3D0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="194" y="526" fill="white" font-family="Inter, Arial" font-size="34" font-weight="900">CHECKED_IN</text>
+  <text x="196" y="566" fill="white" fill-opacity=".72" font-family="Inter, Arial" font-size="19">Ticket checked in</text>
+  <text x="196" y="610" fill="white" fill-opacity=".56" font-family="Inter, Arial" font-size="16">NOX After Dark · Lerato Mokoena</text>
+</svg>
+

@@ -1,0 +1,43 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="m1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(235 92) rotate(60) scale(380)">
+      <stop stop-color="#8B5CF6" stop-opacity=".46"/><stop offset="1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="m2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(620 160) rotate(100) scale(340)">
+      <stop stop-color="#38BDF8" stop-opacity=".3"/><stop offset="1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="poster" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EC4899"/><stop offset=".55" stop-color="#8B5CF6"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="#050509"/>
+  <rect width="900" height="1200" fill="url(#m1)"/>
+  <rect width="900" height="1200" fill="url(#m2)"/>
+  <rect x="250" y="42" width="400" height="1116" rx="58" fill="#080812" stroke="white" stroke-opacity=".18" stroke-width="8"/>
+  <rect x="278" y="86" width="344" height="1028" rx="38" fill="#050509"/>
+  <rect x="398" y="104" width="104" height="8" rx="4" fill="white" fill-opacity=".22"/>
+  <text x="306" y="172" fill="white" font-family="Inter, Arial" font-size="38" font-weight="900" letter-spacing="8">NOX</text>
+  <text x="308" y="202" fill="white" fill-opacity=".58" font-family="Inter, Arial" font-size="15">Discover South Africa nightlife</text>
+  <rect x="306" y="236" width="156" height="50" rx="18" fill="#8B5CF6"/>
+  <text x="354" y="267" fill="white" font-family="Inter, Arial" font-size="16" font-weight="800">Search</text>
+  <rect x="478" y="236" width="116" height="50" rx="18" fill="#38BDF8" fill-opacity=".9"/>
+  <text x="511" y="267" fill="white" font-family="Inter, Arial" font-size="16" font-weight="800">Wallet</text>
+  <rect x="306" y="322" width="288" height="206" rx="26" fill="#141426" stroke="white" stroke-opacity=".12"/>
+  <rect x="326" y="342" width="248" height="96" rx="22" fill="url(#poster)"/>
+  <circle cx="534" cy="382" r="31" fill="white" fill-opacity=".18"/>
+  <text x="326" y="475" fill="white" font-family="Inter, Arial" font-size="24" font-weight="900">NOX After Dark</text>
+  <text x="326" y="504" fill="white" fill-opacity=".62" font-family="Inter, Arial" font-size="14">The Haze Rooftop · Johannesburg</text>
+  <text x="326" y="526" fill="#A5F3FC" font-family="Inter, Arial" font-size="14" font-weight="800">R250 · Amapiano</text>
+  <rect x="306" y="552" width="288" height="138" rx="26" fill="#141426" stroke="white" stroke-opacity=".12"/>
+  <text x="326" y="596" fill="white" font-family="Inter, Arial" font-size="23" font-weight="900">Cape Lights</text>
+  <text x="326" y="626" fill="white" fill-opacity=".62" font-family="Inter, Arial" font-size="14">Signal Club · Cape Town</text>
+  <text x="326" y="654" fill="#A5F3FC" font-family="Inter, Arial" font-size="14" font-weight="800">R320 · House</text>
+  <rect x="306" y="716" width="288" height="294" rx="28" fill="#141426" stroke="white" stroke-opacity=".12"/>
+  <text x="326" y="760" fill="white" font-family="Inter, Arial" font-size="25" font-weight="900">QR Ticket</text>
+  <rect x="374" y="790" width="152" height="152" rx="18" fill="white"/>
+  <g fill="#050509">
+    <rect x="392" y="808" width="34" height="34"/><rect x="474" y="808" width="34" height="34"/><rect x="392" y="890" width="34" height="34"/>
+    <rect x="440" y="824" width="16" height="16"/><rect x="456" y="856" width="16" height="16"/><rect x="488" y="872" width="16" height="16"/><rect x="440" y="904" width="16" height="16"/><rect x="504" y="904" width="10" height="10"/>
+  </g>
+  <text x="344" y="972" fill="white" fill-opacity=".7" font-family="Inter, Arial" font-size="13">NOX-DEMO-TICKET-VALID</text>
+  <rect x="330" y="1044" width="240" height="7" rx="4" fill="white" fill-opacity=".28"/>
+</svg>
+

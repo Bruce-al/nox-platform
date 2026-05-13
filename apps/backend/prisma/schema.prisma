@@ -1,0 +1,105 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  USER
+  PROMOTER
+  ADMIN
+  STAFF
+}
+
+enum TicketStatus {
+  ACTIVE
+  USED
+  CANCELLED
+}
+
+model User {
+  id           String     @id @default(cuid())
+  name         String
+  email        String     @unique
+  passwordHash String
+  role         Role       @default(USER)
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+  events       Event[]    @relation("PromoterEvents")
+  tickets      Ticket[]
+  bookmarks    Bookmark[]
+  checkIns     CheckIn[]  @relation("StaffCheckIns")
+}
+
+model Event {
+  id          String     @id @default(cuid())
+  title       String
+  description String
+  category    String
+  venue       String
+  city        String
+  address     String
+  latitude    Float?
+  longitude   Float?
+  posterUrl   String?
+  date        DateTime
+  startTime   String
+  endTime     String
+  price       Decimal    @db.Decimal(10, 2)
+  capacity    Int
+  promoterId  String
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+  promoter    User       @relation("PromoterEvents", fields: [promoterId], references: [id], onDelete: Cascade)
+  tickets     Ticket[]
+  bookmarks   Bookmark[]
+  checkIns    CheckIn[]
+
+  @@index([city, category, date])
+  @@index([promoterId])
+}
+
+model Ticket {
+  id          String       @id @default(cuid())
+  eventId     String
+  userId      String
+  qrCode      String       @unique
+  status      TicketStatus @default(ACTIVE)
+  checkedInAt DateTime?
+  createdAt   DateTime     @default(now())
+  event       Event        @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  user        User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  checkIns    CheckIn[]
+
+  @@index([eventId])
+  @@index([userId])
+}
+
+model Bookmark {
+  id        String   @id @default(cuid())
+  userId    String
+  eventId   String
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  event     Event    @relation(fields: [eventId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, eventId])
+}
+
+model CheckIn {
+  id        String   @id @default(cuid())
+  ticketId  String
+  eventId   String
+  scannedBy String
+  createdAt DateTime @default(now())
+  ticket    Ticket   @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+  event     Event    @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  staff     User     @relation("StaffCheckIns", fields: [scannedBy], references: [id], onDelete: Cascade)
+
+  @@index([eventId])
+  @@index([ticketId])
+}
+
